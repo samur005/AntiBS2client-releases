@@ -1,28 +1,28 @@
 {
   "app": "AntiBS2client",
   "package": "fun.antibs.client",
-  "version": "2.3.3",
-  "versionCode": 118,
-  "tag": "v2.3.3",
+  "version": "2.3.8",
+  "versionCode": 123,
+  "tag": "v2.3.8",
   "releaseApi": "https://api.github.com/repos/samur005/antibs-client-apk/releases/latest",
-  "releasePage": "https://github.com/samur005/antibs-client-apk/releases/tag/v2.3.3",
+  "releasePage": "https://github.com/samur005/antibs-client-apk/releases/tag/v2.3.8",
   "minSdk": 26,
   "targetSdk": 36,
   "apks": {
     "arm64-v8a": {
-      "name": "AntiBS2client-2.3.3-arm64-v8a.apk",
-      "url": "https://github.com/samur005/antibs-client-apk/releases/download/v2.3.3/AntiBS2client-2.3.3-arm64-v8a.apk",
-      "size": 91993652,
-      "sha256": "9d909d38bcca433f75c89ed093aef02534893be421c5d3e44b38292c4734e05c"
+      "name": "AntiBS2client-2.3.8-arm64-v8a.apk",
+      "url": "https://github.com/samur005/antibs-client-apk/releases/download/v2.3.8/AntiBS2client-2.3.8-arm64-v8a.apk",
+      "size": 92758865,
+      "sha256": "98be2c6975183431aa87fe5fd5d64a6d3842e033afa644f753d1d1cf007aaa68"
     },
     "universal": {
-      "name": "AntiBS2client-2.3.3-universal.apk",
-      "url": "https://github.com/samur005/antibs-client-apk/releases/download/v2.3.3/AntiBS2client-2.3.3-universal.apk",
-      "size": 164841884,
-      "sha256": "419a4cecf7a2ec9700cbb19bd6b65cad0271990d299c8aee4e3302604febf0bc",
+      "name": "AntiBS2client-2.3.8-universal.apk",
+      "url": "https://github.com/samur005/antibs-client-apk/releases/download/v2.3.8/AntiBS2client-2.3.8-universal.apk",
+      "size": 166184493,
+      "sha256": "0e0a935eb47e0198de918faa691ae72ae5bdccb95ba0afcc4d42f20835f9d19f",
       "abis": ["arm64-v8a", "x86_64"]
     }
   },
-  "sha256sums": "https://github.com/samur005/antibs-client-apk/releases/download/v2.3.3/SHA256SUMS.txt",
+  "sha256sums": "https://github.com/samur005/antibs-client-apk/releases/download/v2.3.8/SHA256SUMS.txt",
   "signingCertSha256": "745c951b3ca3d2b462e9c656df81bff446f7dbd5d305ae3445a2af67f3f6751c"
 }
