@@ -1,28 +1,28 @@
 {
   "app": "AntiBS2client",
   "package": "fun.antibs.client",
-  "version": "2.3.19",
-  "versionCode": 134,
-  "tag": "v2.3.19",
+  "version": "2.3.20",
+  "versionCode": 135,
+  "tag": "v2.3.20",
   "releaseApi": "https://api.github.com/repos/samur005/antibs-client-apk/releases/latest",
-  "releasePage": "https://github.com/samur005/antibs-client-apk/releases/tag/v2.3.19",
+  "releasePage": "https://github.com/samur005/antibs-client-apk/releases/tag/v2.3.20",
   "minSdk": 26,
   "targetSdk": 36,
   "apks": {
     "arm64-v8a": {
-      "name": "AntiBS2client-2.3.19-arm64-v8a.apk",
-      "url": "https://github.com/samur005/antibs-client-apk/releases/download/v2.3.19/AntiBS2client-2.3.19-arm64-v8a.apk",
+      "name": "AntiBS2client-2.3.20-arm64-v8a.apk",
+      "url": "https://github.com/samur005/antibs-client-apk/releases/download/v2.3.20/AntiBS2client-2.3.20-arm64-v8a.apk",
       "size": 92870776,
-      "sha256": "d48eb9ae551bb1335626d98fd5193d5eb837ecaff3a9b467f242ceec6be2b7d0"
+      "sha256": "635f1d06539b160594e03c1234678a39624c2b92fa5d90da255dc4240f696f15"
     },
     "universal": {
-      "name": "AntiBS2client-2.3.19-universal.apk",
-      "url": "https://github.com/samur005/antibs-client-apk/releases/download/v2.3.19/AntiBS2client-2.3.19-universal.apk",
+      "name": "AntiBS2client-2.3.20-universal.apk",
+      "url": "https://github.com/samur005/antibs-client-apk/releases/download/v2.3.20/AntiBS2client-2.3.20-universal.apk",
       "size": 166321120,
-      "sha256": "fe80347ef7f6e5a9160d5eb2d63316e93222448fe32bf76f25188f55434d5f5d",
+      "sha256": "91f83fe42f5a74818027cb2e57f34db373a39270302bcc9aa89bcedb193ef5d3",
       "abis": ["arm64-v8a", "x86_64"]
     }
   },
-  "sha256sums": "https://github.com/samur005/antibs-client-apk/releases/download/v2.3.19/SHA256SUMS.txt",
+  "sha256sums": "https://github.com/samur005/antibs-client-apk/releases/download/v2.3.20/SHA256SUMS.txt",
   "signingCertSha256": "745c951b3ca3d2b462e9c656df81bff446f7dbd5d305ae3445a2af67f3f6751c"
 }
