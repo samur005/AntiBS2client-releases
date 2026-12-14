@@ -8,14 +8,14 @@ VPN-клиент для Android и Windows. Добавьте ссылку под
 
 **Прямое скачивание актуальных сборок:**
 
-- **Android 2.3.29:** [Скачать ARM64 APK](https://github.com/samur005/AntiBS2client-releases/releases/download/v2.3.29/AntiBS2client-2.3.29-arm64-v8a.apk) · [Скачать универсальный APK](https://github.com/samur005/AntiBS2client-releases/releases/download/v2.3.29/AntiBS2client-2.3.29-universal.apk)
+- **Android 2.3.30:** [Скачать ARM64 APK](https://github.com/samur005/AntiBS2client-releases/releases/download/v2.3.30/AntiBS2client-2.3.30-arm64-v8a.apk) · [Скачать универсальный APK](https://github.com/samur005/AntiBS2client-releases/releases/download/v2.3.30/AntiBS2client-2.3.30-universal.apk)
 - **Windows x64 2.3.28:** [Скачать установщик EXE](https://github.com/samur005/AntiBS2client-releases/releases/download/v2.3.28/AntiBS2client-2.3.28-windows-x64-setup.exe) · [Скачать Portable ZIP](https://github.com/samur005/AntiBS2client-releases/releases/download/v2.3.28/AntiBS2client-2.3.28-windows-x64-portable.zip)
 
 [Открыть последний релиз на GitHub (Latest)](https://github.com/samur005/AntiBS2client-releases/releases/latest)
 
 | Платформа | Версия | Подробности |
 | --- | --- | --- |
-| **Android** | **2.3.29** | [Описание релиза и SHA-256](https://github.com/samur005/AntiBS2client-releases/releases/tag/v2.3.29) |
+| **Android** | **2.3.30** | [Описание релиза и SHA-256](https://github.com/samur005/AntiBS2client-releases/releases/tag/v2.3.30) |
 | **Windows x64** | **2.3.28** | [Описание релиза и SHA-256](https://github.com/samur005/AntiBS2client-releases/releases/tag/v2.3.28) |
 
 [Все релизы](https://github.com/samur005/AntiBS2client-releases/releases) · [Группа Remnawave X в Telegram](https://t.me/remnawave_x)
